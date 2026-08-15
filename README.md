@@ -1,2 +1,2 @@
-# komunikasi-group-v3
-komunikasi global android
+# komunikasi-group-v2
+KomGrup realtime communication application
